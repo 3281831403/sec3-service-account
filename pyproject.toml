@@ -1,0 +1,12 @@
+[project]
+name = "sec3-service-account"
+version = "0.1.0"
+description = "Service-account credential rotation with overlap and audit records"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
